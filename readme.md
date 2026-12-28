@@ -1,10 +1,10 @@
 # Colorfly Studio
 
-Colorfly Studio es una aplicación web para generar paletas de colores de manera rápida y sencilla. Permite elegir la cantidad de colores, mostrarlos en formato HEX o HSL y copiar cada código al portapapeles.
+Generador de paletas de colores hecho con **HTML semántico, CSS y JavaScript**, sin frameworks.
 
-El proyecto fue realizado como trabajo integrador del Módulo 1 de Full Stack y está desarrollado con HTML semántico, CSS y JavaScript vanilla.
+[Abrir Colorfly Studio](https://carmuegaaldana.github.io/colorfly-studio/) · [Ver capturas](#capturas-del-flujo-principal)
 
-Enlace a la app: https://carmuegaaldana.github.io/ProyectoM1-CarmuegaAldana/
+Elegí 6, 8 o 9 colores y un formato (HEX o HSL). Generá la paleta y copiá el código de una tarjeta para usarlo en tu hoja de estilos. La interfaz ajusta el contraste del texto según el fondo y anuncia la copia mediante un mensaje accesible.
 
 ## Funcionalidades
 
@@ -32,7 +32,7 @@ No se utilizaron frameworks, bibliotecas de JavaScript ni herramientas de compil
 ## Estructura del proyecto
 
 ```text
-ProyectoM1-AldanaCarmuega/
+colorfly-studio/
 ├── css/
 │   └── style.css
 ├── docs/
@@ -138,7 +138,7 @@ Como la aplicación utiliza HTML, CSS y JavaScript sin herramientas de compilaci
 6. Seleccionar la rama main y la carpeta /(root).
 7. Presionar Save y esperar a que GitHub termine la publicación.
 La demo de este proyecto está disponible en:
-https://carmuegaaldana.github.io/ProyectoM1-CarmuegaAldana/
+https://carmuegaaldana.github.io/colorfly-studio/
 
 ## Capturas del flujo principal
 
@@ -173,6 +173,4 @@ Durante el desarrollo se utilizó una herramienta de inteligencia artificial com
 Los prompts utilizados, las decisiones aplicadas y sus evidencias visuales están documentados en [docs/prompts.md](./docs/prompts.md).
 
 
-## Autoría
-
-Desarrollado por Aldana Carmuega para el Proyecto Integrador del Módulo 1 — 2026.
+Proyecto integrador del módulo 1 · [Aldana Carmuega](https://github.com/carmuegaaldana)
